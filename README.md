@@ -1,2 +1,2 @@
 # codewars-snippets
-Solutions mainly in Python, C++, Rust
+Solutions mainly in Rust, Go, Python
