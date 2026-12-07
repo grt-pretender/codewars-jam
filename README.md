@@ -1,2 +1,2 @@
-# codewars-snippets
-Solutions mainly in Rust, Go, Python
+# codewars-jam
+All katas I've made for Codewars, digital signal processing oriented 
